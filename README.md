@@ -17,7 +17,7 @@ Simple Game Hub is a demonstration of **Modular Python Programming**. By separat
 ## 📂 Architecture
 ```bash
 .
-├──  games/             # Logic Package
+├── games/             # Logic Package
 │   ├── __init__.py     # Package Initializer
 │   ├── rock_paper.py   # RPS Logic
 │   └── dice_roll.py    # Dice Game Logic
