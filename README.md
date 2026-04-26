@@ -1,5 +1,6 @@
 # 🕹️ Simple Game Hub
 **A high-quality terminal-based gaming suite built with Python.**
+
 [![GitHub](https://img.shields.io/badge/GitHub-Shivam--044-blue?style=flat&logo=github)](https://github.com/Shivam-044)
 
 -----
@@ -16,9 +17,9 @@ Simple Game Hub is a demonstration of **Modular Python Programming**. By separat
 ## 📂 Architecture
 ```bash
 .
-├── main.py             # System Entry & Menu Controller
-├── games/              # Logic Package
+├──  games/             # Logic Package
 │   ├── __init__.py     # Package Initializer
 │   ├── rock_paper.py   # RPS Logic
 │   └── dice_roll.py    # Dice Game Logic
-└── README.md           # Documentation
+├── README.md           # Documentation 
+└── main.py             # System Entry & Menu Controller
